@@ -6,4 +6,4 @@ You've played FreeCell solitaire with two modes, easy / hard mode, you can pract
 
 FreeCell solitaire has never been more fun! Any questions, please leave some feedback. 
 
-### renxiaolie@gmail.com mp:+8618073042990
+_**renxiaolie@gmail.com mp:+8618073042990**_
