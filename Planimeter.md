@@ -1,4 +1,4 @@
-**Map Measure** is the essential distance mapping app. It measures distances and land areas, perimeter on maps. 
+**Planimeter** is the essential distance mapping app. It measures distances and land areas, perimeter on maps. 
 
 # Features that we included:
 ▪ Search for a location by address, or by accurate latitude, longitude, or let your device find your current location.
@@ -13,3 +13,5 @@
 ▫ Tap layer to switch vector / satellite / night / openseamap / cycle / outdoor maps.
 ▫ Tap any shapes to begin a new measurement include current shape.
 ▫ Tap point to insert or delete.
+
+_**renxiaolie@gmail.com mp:+8618073042990**_
