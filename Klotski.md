@@ -1,4 +1,4 @@
-Move the pink block out from the pink space.
+**Move the pink block out from the pink gap.**
 
 Play the **BEST** Klotski game now. Klotski has a fresh new look, it is one of the most popular puzzle games! Play Klotski that require skill, strategy and patience to win! A true brain training experience!
 
