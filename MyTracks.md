@@ -1,4 +1,4 @@
-Now record GPS tracks, monitor your performance, share your outdoor activities with friends! 
+**Now record GPS tracks, monitor your performance, share your outdoor activities with friends! **
 Do you want to track your outdoor activities?
 Do you need to navigate to waypoints?
 Do you want to store your favorites destinations?
