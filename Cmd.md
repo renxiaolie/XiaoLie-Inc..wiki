@@ -1,4 +1,4 @@
-**BusyBox** is the most popular terminal emulator and SSH/FTP client. Manage files, access hidden device capabilities, and use network tools.
+**Cmd** is the most popular terminal emulator and SSH/FTP client. Manage files, access hidden device capabilities, and use network tools.
 
 Features
 ▪ All standard modules included.
