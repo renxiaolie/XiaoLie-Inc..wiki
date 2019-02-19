@@ -6,7 +6,7 @@
 - Full Apple Health integration
 - Automatically records your distance, steps, floors climbed etc
 - Very accurate and no GPS needed
-- Daily, weekly, monthly, yearly and hourly step values
+- Daily, weekly, monthly, yearly and hourly health values
 - Apple Watch app with clever data syncing
 
 For best results make sure that you keep your iPhone on you as you move throughout the day, ideally in a trouser pocket close to your hips.
