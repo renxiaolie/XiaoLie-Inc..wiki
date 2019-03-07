@@ -28,4 +28,4 @@ Features:
 Make sure GPS working background normally, please switch "ALLOW ACCESS LOCATION" into 'Always'.
 Long term using GPS, will dramatically increase your battery consumption.
 
-_**renxiaolie@gmail.com mp:+8618073042990**_
+_**renxiaolie@gmail.com mp:+8618123238386**_
